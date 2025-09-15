@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+
+  <link rel="stylesheet" href="css/estilos-generales.css">
+  <link rel="stylesheet" href="css/animaciones.css">
+  <link rel="stylesheet" href="css/navbar.css">
+  <link rel="stylesheet" href="css/info-empresa.css">
+  <link rel="stylesheet" href="css/beneficios.css">
+  <link rel="stylesheet" href="css/tipos-de-servicios.css">
+  <link rel="stylesheet" href="css/nuestros-proyectos.css">
+  <link rel="stylesheet" href="css/contactanos.css">
+  <link rel="stylesheet" href="css/footer.css">
+
+</head>
+<body>
+<header>
+    <div class="fondo"></div>
+  <nav>
+    <ul class="navbar">
+      <li onclick=ocultarnavbar()><a href="#"><i class="bi bi-x"></i></a></li>
+      <li><a href="#">Inicio</a></li>
+      <li><a href="#nosotros-empresa">Nosotros</a></li>
+      <li><a href="#tipos-servicios">Servicios</a></li>
+      <li><a href="#nuestros-proyectos">Proyectos</a></li>
+      <li><a href="#contactanos">Contactanos</a></li>
+    </ul>
+
+    <ul>
+      <li class="logo"><a href="#">Logo</a></li>
+      <li class="paraMobil"><a href="#">Inicio</a></li>
+      <li class="paraMobil"><a href="#nosotros-empresa">Nosotros</a></li>
+      <li class="paraMobil"><a href="#tipos-servicios">Servicios</a></li>
+      <li class="paraMobil"><a href="#nuestros-proyectos">Proyectos</a></li>
+      <li class="paraMobil"><a href="#contactanos">Contactanos</a></li>
+      <li onclick=mostrarnavbar()><a href="#"><i class="bi bi-list"></i></a></li>
+    </ul>
+  </nav>
+
+<script>
+  function mostrarnavbar(){
+    document.querySelector('.navbar').style.display = 'flex';
+  }
+
+  function ocultarnavbar(){
+    document.querySelector('.navbar').style.display = 'none';
+  }
+
+  // Capturar clics en los enlaces del menú
+  document.querySelectorAll('.navbar a').forEach(link => {
+    link.addEventListener('click', function(e){
+      e.preventDefault(); // Evita recargar la página
+      const destino = document.querySelector(this.getAttribute('href'));
+      if(destino){
+        destino.scrollIntoView({ behavior: 'smooth' }); // Scroll suave
+      }
+      ocultarnavbar(); // Cerrar menú
+    });
+  });
+</script>
+</header>
+
+<!-- -----------------Fondo-Navbar---------------------- -->
+
+<div class="fondo-navbar">
+  <div class="capa-superpuesta">
+    <div class="titulo">CONSTRUCCIÓN EN DRYWALL</div>
+    <div class="texto-navbar">Lorem ipsum dolor sit amet consectetur adipisicing elit. Odio officia ipsa, tempora saepe quia ipsum nulla laboriosam libero. Mollitia ducimus nihil architecto hic esse dicta cum ut ex error dolorem!
+    </div>
+  </div>
+</div>
+
+
+<!-- ----------------Info-de-la-Empresa------------------- -->
+<section class="seccion-nosotros" id="nosotros-empresa">
+  <div class="contenedor-nosotros-info">
+    <div class="nosotros-info">
+      <h4>Construye Rápido y Económico con Drywall</h4>
+      <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Consequuntur, magnam neque molestias et at impedit porro voluptate iusto dignissimos inventore omnis! Dolores illum quibusdam debitis iste dolorem placeat minima quam.</p>
+      <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Odit voluptatem nesciunt vel, praesentium id veritatis fugiat excepturi expedita voluptate ad maxime molestias eligendi unde enim dolorum dolore perferendis sint sed?</p>
+      <a href="#" class="enlace-animado">ver proyectos</a>
+      <button>Cotizaciones</button>
+    </div>
+    <div class="nosotros-foto">
+      <div class="caja"><i class="bi bi-award"></i><p></p></div>
+    </div>
+  </div>
+</section>
+
+
+
+
+<!-- ----------------Conoce-los-beneficios--------------- -->
+<section class="conoce-los-beneficios">
+
+  <h2 class="titulo-animado">Conoce los beneficios del drywall</h2>
+
+  <div class="contenedor-beneficios">
+    <div class="carta beneficio-carta1">
+      <div class="contenido-beneficio">
+        <div>1</div>
+        <h4>Rápida instalación</h4>
+        <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Eligendi nam, cupiditate atque itaque fugit consectetur architecto eum  cum provident expedita dicta, quae amet! Asperiores natus consequuntur doloribus.</p>
+      </div>
+    </div>
+
+    <div class="carta beneficio-carta2">
+      <div class="contenido-beneficio">
+        <div>2</div>
+        <h4>Eficiencia energética</h4>
+        <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Eligendi nam, cupiditate atque itaque fugit consectetur architecto eum  cum provident expedita dicta, quae amet! Asperiores natus consequuntur doloribus.</p>
+      </div>
+    </div>
+
+    <div class="carta beneficio-carta3">
+      <div class="contenido-beneficio">
+        <div>3</div>
+        <h4>Reducción de costos</h4>
+        <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Eligendi nam, cupiditate atque itaque fugit consectetur architecto eum cum provident expedita dicta, quae amet! Asperiores natus consequuntur doloribus.</p>
+      </div>
+    </div>
+
+
+    <div class="carta beneficio-carta4">
+      <div class="contenido-beneficio">
+        <div>4</div>
+        <h4>Aislamiento acústico</h4>
+        <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Eligendi nam, cupiditate atque itaque fugit consectetur architecto eum cum provident expedita dicta, quae amet! Asperiores natus consequuntur doloribus.</p>
+      </div>
+    </div>
+  </div>
+
+
+  <!-- ----------------Tipos-de-servicios--------------- -->
+  <h2 class="titulo-animado">Nuestros Tipos de servicios</h2>
+
+ <section class="tipos-de-servicios" id="tipos-servicios">
+   <div class="contenedor-tipos-de-servicios">
+
+    <div class="servicio-carta">
+      <div class="fondo-animado fondo-animado-1"></div>
+       <div class="contenido-inferior"> 
+         <h4>Instalación de Puertas y Ventanas</h4>
+         <p>Descripción breve del servicio.</p>
+        </div>
+    </div>
+
+    <div class="servicio-carta">
+      <div class="fondo-animado fondo-animado-2"></div>
+       <div class="contenido-inferior"> 
+         <h4>Construcción y Matenimiento</h4>
+         <p>Descripción breve del servicio.</p>
+        </div>
+    </div>
+
+    <div class="servicio-carta">
+      <div class="fondo-animado fondo-animado-3"></div>
+       <div class="contenido-inferior"> 
+         <h4>Cielo Raso / Baldosa</h4>
+         <p>Descripción breve del servicio.</p>
+        </div>
+    </div>
+
+    <div class="servicio-carta">
+      <div class="fondo-animado fondo-animado-4"></div>
+       <div class="contenido-inferior"> 
+         <h4>Enchapes</h4>
+         <p>Descripción breve del servicio.</p>
+        </div>
+    </div>
+    <div class="servicio-carta">
+      <div class="fondo-animado fondo-animado-5"></div>
+       <div class="contenido-inferior"> 
+         <h4>Instalaciones Sanitarias</h4>
+         <p>Descripción breve del servicio.</p>
+        </div>
+
+    </div>
+    <div class="servicio-carta">
+      <div class="fondo-animado fondo-animado-6"></div>
+       <div class="contenido-inferior"> 
+         <h4>Laminados</h4>
+         <p>Descripción breve del servicio.</p>
+        </div>
+    </div>
+<!-- faltan img nuevas -->
+<!--  
+    <div class="servicio-carta">
+      <div class="fondo-animado fondo-animado-2"></div>
+       <div class="contenido-inferior"> 
+         <h4>Pintura y Empastados</h4>
+         <p>Descripción breve del servicio.</p>
+        </div>
+    </div>
+
+    <div class="servicio-carta">
+      <div class="fondo-animado fondo-animado-2"></div>
+       <div class="contenido-inferior"> 
+         <h4>Techos en Drywall</h4>
+         <p>Descripción breve del servicio.</p>
+        </div>
+    </div>
+
+    <div class="servicio-carta">
+      <div class="fondo-animado fondo-animado-2"></div>
+       <div class="contenido-inferior"> 
+         <h4>Laminados</h4>
+         <p>Descripción breve del servicio.</p>
+        </div>
+    </div>
+
+   </div> -->
+
+ </section>
+
+
+ <!-- Nuestros Proyectos -->
+ <h2 class="titulo-animado">Nuestros Proyectos</h2>
+
+<section class="nuestros-proyectos" id="nuestros-proyectos">
+
+  <div class="tarjetas-contenedor">
+
+    <!-- Tarjeta 1 -->
+    <div class="tarjeta">
+      <img src="img/fondo-1.jpg" alt="Proyecto 1">
+      <div class="tarjeta-contenido">
+        <h4>Pared divisoria en oficina</h4>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Nemo quasi esse dolorem illo ipsum adipisci minima cupiditate ratione ad fugiat provident molestias error aspernatur non, consectetur doloribus atque, odio et..</p>
+        <button onclick="abrirModal('modal1')">Ver más</button>
+      </div>
+    </div>
+
+    <!-- Tarjeta 2 -->
+    <div class="tarjeta">
+      <img src="img/fondo-2.jpg" alt="Proyecto 2">
+      <div class="tarjeta-contenido">
+        <h4>Decoración de sala</h4>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Nemo quasi esse dolorem illo ipsum adipisci minima cupiditate ratione ad fugiat provident molestias error aspernatur non, consectetur doloribus atque, odio et..</p>
+        <button onclick="abrirModal('modal2')">Ver más</button>
+      </div>
+    </div>
+
+    <!-- Tarjeta 3 -->
+    <div class="tarjeta">
+      <img src="img/fondo-3.jpg" alt="Proyecto 3">
+      <div class="tarjeta-contenido">
+        <h4>Techo falso en comedor</h4>
+        <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Ratione quis tempora odit. Veritatis illum perspiciatis dolor libero placeat harum hic ratione officia eligendi, totam aut, veniam nemo tempore iure earum?.</p>
+        <button onclick="abrirModal('modal3')">Ver más</button>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- MODAL 1 -->
+  <div id="modal1" class="modal">
+    <div class="modal-contenido">
+      <span class="cerrar" onclick="cerrarModal('modal1')">&times;</span>
+      <div class="modal-cuerpo">
+        <div class="modal-imagen">
+          <img src="img/fondo-1.jpg" alt="Proyecto 1 Detalle">
+        </div>
+        <div class="modal-texto">
+          <h4>Pared divisoria en oficina</h4>
+          <p>
+            Lorem ipsum dolor, sit amet consectetur adipisicing elit. Ad et accusamus, possimus, eaque facilis deserunt debitis repudiandae quo mollitia veritatis, quam blanditiis natus magnam similique explicabo aliquam eligendi ipsum quasi!
+          </p>
+          <ul>
+            <li>Material: Placas de drywall 12mm</li>
+            <li>Tiempo de instalación: 3 días</li>
+            <li>Ubicación: Lima, Perú</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL 2 -->
+  <div id="modal2" class="modal">
+    <div class="modal-contenido">
+      <span class="cerrar" onclick="cerrarModal('modal2')">&times;</span>
+      <div class="modal-cuerpo">
+        <div class="modal-imagen">
+          <img src="img/fondo-2.jpg" alt="Proyecto 2 Detalle">
+        </div>
+        <div class="modal-texto">
+          <h3>Decoración de sala</h3>
+          <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Accusamus dignissimos explicabo, laborum cum autem quam quia molestiae quod, sit quis obcaecati laudantium, qui voluptatibus eligendi error nesciunt odit iusto aperiam.
+          </p>
+          <ul>
+            <li>Estilo: Moderno minimalista</li>
+            <li>Tiempo de ejecución: 5 días</li>
+            <li>Ubicación: Arequipa, Perú</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL 3 -->
+  <div id="modal3" class="modal">
+    <div class="modal-contenido">
+      <span class="cerrar" onclick="cerrarModal('modal3')">&times;</span>
+      <div class="modal-cuerpo">
+        <div class="modal-imagen">
+          <img src="img/fondo-3.jpg" alt="Proyecto 3 Detalle">
+        </div>
+        <div class="modal-texto">
+          <h3>Techo falso en comedor</h3>
+          <p>
+            Lorem ipsum dolor, sit amet consectetur adipisicing elit. Ut inventore et, voluptatum odit error ratione fuga dignissimos expedita consequuntur quisquam est voluptatem quos laborum doloribus excepturi nisi maxime vitae veritatis!
+          </p>
+          <ul>
+            <li>Material: Drywall + estructura metálica</li>
+            <li>Tiempo de instalación: 4 días</li>
+            <li>Ubicación: Trujillo, Perú</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</section>
+
+<script>
+  function abrirModal(id) {
+    document.getElementById(id).style.display = 'flex';
+  }
+  function cerrarModal(id) {
+    document.getElementById(id).style.display = 'none';
+  }
+</script>
+
+
+
+<!---------------------- Contactanos ----------------------->
+<h2 class="titulo-animado">Contáctanos</h2>
+
+<section class="contactanos" id="contactanos">
+  <div class="contenedor-contactanos">
+    <div class="mapa-contactanos">
+      <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d13170.93184504514!2d-75.33433793194082!3d-11.057993802745465!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x910974ba67d5ad2b%3A0xfa9d245f2876819e!2sParque%20Principal%20de%20la%20Merced!5e0!3m2!1ses-419!2spe!4v1756579188899!5m2!1ses-419!2spe" width="100%" height="70%" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </div>
+    <div class="formulario">
+      <form>
+        <h4 class="titulo-con-lineas">Cotizaciones</h4>
+        <h4 class="subtitulo">Nombre</h4>
+        <input type="text" placeholder="Nombre" required>
+        <h4 class="subtitulo">Correo electrónico</h4>
+        <input type="email" placeholder="Correo electrónico" required>
+        <h4 class="subtitulo">Mensaje</h4>
+        <textarea placeholder="Escribe aquí un mensaje" cols="60" rows="6" required></textarea>
+        <button>Cotizaciones</button>
+      </form>
+    </div>
+  </div>
+
+</section>
+
+<!-- ---------------------footer ------------------------>
+<footer>
+  <div class="parte-final">
+    <div class="redes-sociales">
+      <div class="logo-footer">Logo</div>
+      <p class="copyright">© 2023 Construcción de Drywall. Todos los derechos reservados.</p>
+
+      <div class="redes-sociales">Redes sociales
+        <div class="iconos">
+          <div class="icono icono-facebook"><i class="bi bi-facebook"></i></div>
+          <div class="icono icono-whatsapp"><i class="bi bi-whatsapp"></i></div>
+          <div class="icono icono-twitter"><i class="bi bi-twitter-x"></i></div>
+          <div class="icono icono-instagram"><i class="bi bi-instagram"></i></div>
+        </div>
+      </div>
+
+    </div>
+    <div class="informacion">
+      <p>Dirección: Av. Siempre Viva 123, Lima, Perú</p>
+      <p>Teléfono: (01) 234-5678</p>
+      <p>Correo: contacto@drywall.com</p>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

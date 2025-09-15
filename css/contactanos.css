@@ -1,0 +1,149 @@
+.contactanos{
+  scroll-margin-top: 180px;
+}
+
+.contactanos h2{
+   margin-left: 50px;
+  margin-bottom: 40px;
+  display: flex;
+  flex-wrap: wrap;
+  width: 80%;
+}
+
+.contactanos .contenedor-contactanos {
+  display: flex;
+  width: 70%;
+  height: 700px;
+  justify-content: center;
+  align-items: flex-start;
+  margin: auto;
+  margin-top: 20px;
+}
+
+.contactanos .mapa-contactanos{
+  flex: 1;
+  margin-right: 20px;
+}
+
+.contactanos .formulario{
+  margin-left: 20px;
+}
+
+.contactanos .formulario {
+  flex: 1;
+}
+
+.mapa-contactanos{
+  width: 100%;
+  height: 100%;
+  min-height: 350px;
+}
+
+
+
+.titulo-con-lineas {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  margin-bottom: 2rem;
+  font-size: 28px;
+  font-weight: bold;
+  color: #333;
+
+  position: relative;
+}
+
+.titulo-con-lineas::before,
+.titulo-con-lineas::after {
+  content: "";
+  flex: 1;
+  border-bottom: 2px solid var(--color-primario);
+  margin: 0 15px; 
+}
+
+.subtitulo{
+  font-size: 20px;
+  font-weight: bold;
+  margin: 5px 0;
+  padding: 10px 0;
+
+  border-left: solid var(--color-primario);
+  padding-left: 10px;
+  margin-bottom: 10px;
+}
+
+form input,textarea {
+  margin-bottom: 10px;
+  outline: 0;
+  background: rgb(255, 255, 255);
+  box-shadow: transparent 0px 0px 0px 1px inset;
+  padding: 0.6em;
+  margin-bottom: 1rem;
+  border-radius: 14px;
+  border: 1px solid var(--color-primario);
+  color: var(--color-terciario);
+}
+
+textarea{
+  padding: 15px;
+}
+
+form button{
+  width: 80%;
+  margin: auto;
+  margin-top:10px;
+}
+
+
+.formulario{
+  width: 100%;
+  height: 100%;
+}
+
+.formulario form{
+  display: flex;
+  flex-direction: column;
+}
+
+@media (max-width: 1200px) {
+  .contactanos .contenedor-contactanos {
+    width: 90%;
+  }
+}
+
+
+@media (max-width: 900px) {
+  .contactanos .contenedor-contactanos {
+    flex-direction: column;
+    height: auto;
+  }
+
+  iframe{
+    height: 450px;
+    min-width: 350px;
+    max-width: 700px;
+  }
+  
+
+  form button{
+  width: 80%;
+  height: 250px;
+  margin: auto;
+  margin-top:10px;
+}
+
+
+  .contactanos .mapa-contactanos {
+    margin: 0;
+    margin-bottom: 20px;
+  }
+
+  .contactanos .formulario {
+    margin: 0;
+  }
+
+  .formulario form{
+    height: 450px;
+  }
+}

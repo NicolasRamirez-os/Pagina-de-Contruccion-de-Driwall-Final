@@ -1,0 +1,117 @@
+*{
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: "Roboto ", sans-serif;
+  text-decoration: none;
+  list-style: none;
+}
+
+body {
+  background-color: #ffffff;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+:root{
+  --color-primario: rgb(242, 98, 55);
+  --color-secundario-gradiente:  -webkit-linear-gradient(90deg, #ffd700,#ff8c00,#ff4500);
+  --color-terciario: rgb(0, 0, 0);
+  --color-cuartario: rgb(126, 126, 126);
+
+}
+
+
+
+p{
+  font-size: 1rem;
+  color: #333;
+  line-height: 1.5;
+  margin-bottom: 10px;
+  padding-bottom: 10px;
+}
+
+/* --------------------Boton estilos--------------------*/
+
+button {
+  display: flex;
+  position: relative;
+  justify-content: center;
+  align-items: center;
+  margin: auto;
+  min-width: 250px;
+  width: 100%;
+  min-height: 30px;
+  margin-top: 10px;
+  border: 1px solid var(--color-primario);
+  border-radius: 2rem;
+  background-color: transparent;
+  transition: all 0.3s;
+  cursor: pointer;
+  color: var(--color-primario);
+  font-size: 1.2rem;
+  font-weight: 550;
+  overflow: hidden;
+  transition: color 0.5s ease, transform 0.2s ease;
+}
+
+button::before{
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  inset: 0;
+  clip-path: circle(0% at 50% 50%);
+  background: -webkit-linear-gradient(90deg, #ffd700,#ff8c00,#ff4500);
+  background: linear-gradient(90deg, #ffd700,#ff8c00,#ff4500);
+  z-index: -1;
+  transition: clip-path 0.8s ease;
+}
+
+button:hover::before{
+  clip-path: circle(150% at 50% 50%);
+}
+
+button:hover {
+  color: #fff;
+  transform: scale(1.03);
+}
+
+button:active {
+  transform: scale(0.9); 
+}
+
+
+.titulo-animado {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: var(--color-terciario);
+  text-align: center;
+  margin: auto;
+  margin-bottom: 40px;
+  margin-top: 40px;
+}
+
+.titulo-animado::before,
+.titulo-animado::after {
+  content: "";
+  flex: 1; /* para que la linea se expanda muy importante  */
+  height: 3px;
+  margin: 0 15px;
+  border-radius: 4px;
+  background: var(--color-terciario);
+}
+
+@media (max-width: 600px) {
+  .titulo-animado {
+    font-size: 1.5rem;
+    margin-bottom: 20px;
+    margin-top: 20px;
+  }
+}
